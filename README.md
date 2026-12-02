@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Saad Ullah 👋
 
-<!--
-**Sullah11011/Sullah11011** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**I teach people to build AI — and to break and defend systems.**
 
-Here are some ideas to get you started:
+Senior Lecturer in AI & Cybersecurity at the **Arfa Karim Technology Incubator**, Lahore · Founder of **SK Cyber Technologies** · MS Artificial Intelligence researcher at **Superior University**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔭 What I work on
+
+- **Teaching** machine learning, ethical hacking and digital forensics to undergraduates, MS/PhD researchers and professionals — and AI to young learners worldwide
+- **Research** at the intersection of AI and security: hybrid quantum-classical deep learning for **intrusion detection in IoT networks**, post-quantum authentication for zero-trust systems
+- **Building** practical AI-for-security tools: phishing detection, SOC chatbots, SIEM optimisation and agentic AI workflows
+
+### 📌 Featured repositories
+
+| Repository | What's inside |
+|---|---|
+| [AI-Projects-2026](https://github.com/Sullah11011/AI-Projects-2026) | Agentic, generative and physical AI projects, plus BERT phishing detection, a SOC chatbot and a SIEM optimiser |
+| [Huggingface-Models](https://github.com/Sullah11011/Huggingface-Models) | 30 ready-to-deploy Gradio apps for Hugging Face Spaces: NLP, vision, audio, data/ML and security utilities |
+| [Python-Projects-2024](https://github.com/Sullah11011/Python-Projects-2024) | 90 notebooks across 9 cybersecurity × AI themes, from IDS to RL-driven defence |
+| [n8n-Projects-2026](https://github.com/Sullah11011/n8n-Projects-2026) | 20 automation workflows built with n8n |
+
+### 🛠️ Toolbox
+
+- **AI / ML:** Python · PyTorch · TensorFlow · scikit-learn · Hugging Face Transformers · Gradio
+- **Security:** Kali Linux · Metasploit · Burp Suite · Nmap · Wireshark · Suricata · Splunk
+- **Engineering:** Docker · Next.js · TypeScript · n8n
+
+### 📫 Find me
+
+[LinkedIn](https://www.linkedin.com/in/saadullah-/) · [Hugging Face](https://huggingface.co/Saadullah11011)
