@@ -21,6 +21,7 @@ Senior Lecturer in AI & Cybersecurity at the **Arfa Karim Technology Incubator**
 | [Python-Projects-2024](https://github.com/Sullah11011/Python-Projects-2024) | 90 notebooks across 9 cybersecurity × AI themes, from IDS to RL-driven defence |
 | [n8n-Projects-2026](https://github.com/Sullah11011/n8n-Projects-2026) | 20 automation workflows built with n8n |
 | [office-management-bots](https://github.com/Sullah11011/office-management-bots) | Six Telegram bots for running an office: attendance, leave approvals, meeting-room booking, tasks with reminders, visitor check-in and supply inventory (Python, SQLite, Docker) |
+| [bizsuite](https://github.com/Sullah11011/bizsuite) | Multi-tenant SaaS any small business can sign up to: customers, invoices and payments, appointments, stock, team roles and subscription plans (FastAPI, web dashboard) |
 
 ### 🛠️ Toolbox
 
